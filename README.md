@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Iresha Ranaweera</h1>
 <h3 align="center">Electrical & Electronic Engineering Student | University of Peradeniya</h3>
-<p align="center">Final year undergraduate specializing in AI, Machine Learning, Signal Processing, Robotics, and Embedded Systems. Passionate about developing intelligent solutions that bridge hardware and software to address real-world engineering challenges.</p>
+<p align="center">Fresh graduate specializing in AI, Machine Learning, Signal Processing Robotics, and Embedded Systems. Passionate about developing intelligent solutions that bridge hardware and software to address real-world engineering challenges.</p>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
