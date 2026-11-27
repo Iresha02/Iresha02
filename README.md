@@ -2,7 +2,7 @@
 <h3 align="center">BSc (Hons) in Electrical & Electronic Engineering | University of Peradeniya</h3>
 <p align="center">Electrical and electronic engineering graduate with a strong interest in research and development. My work sits at the intersection of AI, machine learning, signal processing, robotics, and embedded systems, with a focus on building intelligent systems that connect hardware and software to solve real-world engineering problems.</p>
 
-<h3 align="left">🔬 Research Interests:</h3>
+<h3 align="left">Research Interests:</h3>
 <ul>
 <li><strong>Machine Learning & Computer Vision:</strong> Deep learning methods for image analysis and perception</li>
 <li><strong>Signal & Image Processing:</strong> Digital signal processing and multispectral imaging</li>
@@ -35,9 +35,9 @@
 
 <h3 align="left">Technical Expertise:</h3>
 <ul>
-<li><strong>AI & Machine Learning:</strong> Deep Learning (PyTorch), Computer Vision, Image Processing, Data Analysis</li>
+<li><strong>AI & Machine Learning:</strong> Deep Learning, Computer Vision, Image Processing, Data Analysis</li>
 <li><strong>Signal Processing:</strong> Digital Signal Processing, Multispectral Imaging</li>
-<li><strong>Embedded Systems:</strong> Microcontrollers (ATmega328P, Arduino, Raspberry Pi), PCB Design (KiCad)</li>
+<li><strong>Embedded Systems:</strong> Microcontrollers (ATmega328P, Arduino, Raspberry Pi), PCB Design (Altium Designer)</li>
 <li><strong>Control Systems:</strong> Advanced Control Systems, Simulink Modelling</li>
 <li><strong>Development Tools:</strong> Git, Proteus, Arduino IDE, Simulink, Ubuntu</li>
 </ul>
