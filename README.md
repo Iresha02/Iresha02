@@ -1,6 +1,14 @@
 <h1 align="center">Hi 👋, I'm Iresha Ranaweera</h1>
-<h3 align="center">Electrical & Electronic Engineering Student | University of Peradeniya</h3>
-<p align="center">Fresh graduate specializing in AI, Machine Learning, Signal Processing Robotics, and Embedded Systems. Passionate about developing intelligent solutions that bridge hardware and software to address real-world engineering challenges.</p>
+<h3 align="center">BSc (Hons) in Electrical & Electronic Engineering | University of Peradeniya</h3>
+<p align="center">Electrical and electronic engineering graduate with a strong interest in research and development. My work sits at the intersection of AI, machine learning, signal processing, robotics, and embedded systems, with a focus on building intelligent systems that connect hardware and software to solve real-world engineering problems.</p>
+
+<h3 align="left">🔬 Research Interests:</h3>
+<ul>
+<li><strong>Machine Learning & Computer Vision:</strong> Deep learning methods for image analysis and perception</li>
+<li><strong>Signal & Image Processing:</strong> Digital signal processing and multispectral imaging</li>
+<li><strong>Intelligent Embedded Systems:</strong> Deploying AI on resource-constrained hardware</li>
+<li><strong>Robotics & Control:</strong> Advanced control systems and autonomous systems</li>
+</ul>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -28,8 +36,9 @@
 <h3 align="left">Technical Expertise:</h3>
 <ul>
 <li><strong>AI & Machine Learning:</strong> Deep Learning (PyTorch), Computer Vision, Image Processing, Data Analysis</li>
-<li><strong>Embedded Systems:</strong> Microcontrollers (ATmega328P, Arduino, Raspberry Pi), PCB Design (KiCad), Control Systems</li>
-<li><strong>Signal Processing:</strong> Digital Signal Processing, Multispectral Imaging, Advanced Control Systems</li>
+<li><strong>Signal Processing:</strong> Digital Signal Processing, Multispectral Imaging</li>
+<li><strong>Embedded Systems:</strong> Microcontrollers (ATmega328P, Arduino, Raspberry Pi), PCB Design (KiCad)</li>
+<li><strong>Control Systems:</strong> Advanced Control Systems, Simulink Modelling</li>
 <li><strong>Development Tools:</strong> Git, Proteus, Arduino IDE, Simulink, Ubuntu</li>
 </ul>
 
@@ -40,5 +49,5 @@
 </ul>
 
 <p align="center">
-<em>Open to internship opportunities and collaborative projects in AI, robotics, automation, and embedded systems.</em>
+<em>Open to research assistant positions, graduate studies (MSc/PhD), and R&D collaborations in AI, signal processing, robotics, and embedded systems.</em>
 </p>
